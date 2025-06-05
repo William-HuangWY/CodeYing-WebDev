@@ -29,7 +29,7 @@ export const glowCard = {
           <p>{{ content }}</p>
           <div :class="className + '-info-detail'">
             <a style="cursor: auto;">
-              <span>{{ detail.period.start }} - {{ detail.period.start }}&nbsp;&nbsp;</span>
+              <span>{{ detail.period.start }} - {{ detail.period.end }}&nbsp;&nbsp;</span>
             </a>
             <br/>
             <a :href="detail.organization.url" target="_blank">
