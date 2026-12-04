@@ -1,4 +1,4 @@
-![CodeYing DevRepo Cover](public_html\static\img\home\project\snapshot\cover-picture.png)
+![CodeYing DevRepo Cover](public_html/static/img/home/project/snapshot/cover-picture.png)
 
 # CodeYing-DevRepo
 
