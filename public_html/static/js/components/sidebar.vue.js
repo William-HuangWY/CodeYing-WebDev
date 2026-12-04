@@ -26,7 +26,7 @@ export const sideBar = {
                     text: 'GitHub',
                 },
                 { // LinkedIn
-                    href: 'https://www.linkedin.com/in/%E5%A8%81%E7%A9%8E-%E9%BB%83-1286a531b/',
+                    href: 'https://www.linkedin.com/in/weiyinghuang/',
                     svg: {
                         xmlns: 'http://www.w3.org/2000/svg',
                         viewBox: '0 0 16 16', width: "48", height: "32",
@@ -38,7 +38,7 @@ export const sideBar = {
                     text: 'LinkedIn',
                 },
                 { // Discord
-                    href: 'https://discord.gg/agJxUD2K',
+                    href: 'http://discord.com/users/720657618959466517', // 'https://discord.gg/agJxUD2K',
                     svg: {
                         xmlns: 'http://www.w3.org/2000/svg',
                         viewBox: '0 0 16 16', width: "48", height: "32",

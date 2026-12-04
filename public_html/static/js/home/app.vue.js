@@ -95,7 +95,7 @@ app.component('intro-section', {
 
         <p :class="className + '-description'">
           Hi, I'm <span style='color: #9C5FCA; font-weight: bold;'>Wei-Ying Huang (William)</span>, a passionate developer with a deep interest in technology.
-          Building on a strong foundation in software development, I am currently planning to pursue a master's in Computer Science to further deepen my expertise.
+          Building on a strong foundation in software development, I am currently pursueing my master's in Computer Science at Oregon State University to further deepen my expertise.
           Through this platform, I aim to share my journey, explore new concepts, and continue growing as a developer.
         </p>
 
@@ -175,14 +175,14 @@ app.component('skill-section', {
                     { title: 'Grid', description: 'CSS layout system for complex layouts.' },
                 ],
             },
-            { // PHP
-                name: 'PHP',
-                texturePath: `${this.textureFolder}/PHP-Texture.png`,
-                level: 'Intermediate',
-                tag: ['Web Development', 'Back-End Development', 'Laravel'],
+            { // Csharp
+                name: 'Csharp',
+                texturePath: `${this.textureFolder}/CS-Texture.png`,
+                level: 'Advanced',
+                tag: ['Game Development', 'Gameplay Programming'],
                 content: [
-                    { title: 'Laravel', description: 'Popular PHP framework for web applications.' },
-                    { title: 'Symfony', description: 'Framework for building robust applications.' },
+                    { title: 'Unity', description: 'Popular game engine for creating 2D and 3D games.' },
+                    { title: 'Gameplay Systems', description: 'Developing game mechanics and gameplay systems.' },
                 ],
             },
             { // C
@@ -194,13 +194,14 @@ app.component('skill-section', {
                     { title: 'Embedded Systems', description: 'Programming for microcontrollers and hardware.' },
                 ]
             },
-            { // Csharp
-                name: 'Csharp',
-                texturePath: `${this.textureFolder}/CS-Texture.png`,
+            { // PHP
+                name: 'PHP',
+                texturePath: `${this.textureFolder}/PHP-Texture.png`,
                 level: 'Intermediate',
-                tag: ['Game Development'],
+                tag: ['Web Development', 'Back-End Development', 'Laravel'],
                 content: [
-                    { title: 'Unity', description: 'Popular game engine for creating 2D and 3D games.' },
+                    { title: 'Laravel', description: 'Popular PHP framework for web applications.' },
+                    { title: 'Symfony', description: 'Framework for building robust applications.' },
                 ],
             },
             { // Java
@@ -284,11 +285,31 @@ app.component('experience-section', {
         return {
             className: 'experience-section',
             downloadIconSrc: `${srcURL}img/home/icons/white/cloud-download.png`,
-            downloadFileSrc: `${srcURL}files/home/resume.pdf`,
+            downloadFileSrc: `${srcURL}files/home/resume_2026.pdf`,
             experiences: [
+              { // Co-Founder & Creative Director / Programmer
+                title: 'Co-Founder & Programmer',
+                icon: `${srcURL}img/home/icons/exprience/programmer.png`,
+                content: 'Co-founded Isolated Star Studio and lead creative direction for Reel Friends, an indie co-op fishing game. Responsible for game design, gameplay planning, and developing systems using Unity and C-Sharp.',
+                detail: {
+                    period: { start: 'Sep. 2026', end: 'Present' },
+                    organization: { name: 'Isolated Star Studio', url: 'https://github.com/isolated-star-studio' },
+                    location: { city: 'Kaohsiung, TW.', map: 'https://maps.app.goo.gl/itQjd2up2PMDNnnT7' }
+                },
+              },
+              // { // Computer Science Student
+              //   title: 'Computer Science Student',
+              //   icon: `${srcURL}img/home/icons/exprience/programmer.png`,
+              //   content: 'Specialized in AI and Machine Learning. Completed a senior project on deep reinforcement learning in financial markets, increasing trading returns using LSTM for advanced analysis.',
+              //   detail: {
+              //       period: { start: 'Sep. 2020', end: 'Jun. 2024' },
+              //       organization: { name: 'NSYSU', url: 'https://www.nsysu.edu.tw/' },
+              //       location: { city: 'Kaohsiung, TW.', map: 'https://maps.app.goo.gl/bp1ku3nkEJKXud639' }
+              //   },
+              // },
               { // Software Application Intern
                 title: 'Software Application Intern',
-                icon: `${srcURL}img/home/icons/exprience/programmer.png`,
+                icon: `${srcURL}img/home/icons/exprience/database.png`,
                 content: 'Contributed to process optimization and reinforcement learning applications. Developed intelligent image recognition for wafer testing and auto online data analysis.',
                 detail: {
                     period: { start: 'Jan. 2023', end: 'Dec. 2023' },
@@ -296,22 +317,12 @@ app.component('experience-section', {
                     location: { city: 'Kaohsiung, TW.', map: 'https://maps.app.goo.gl/wq3Zo1vTfQdAb62i9' }
                 },
               },
-              { // Computer Science Student
-                title: 'Computer Science Student',
-                icon: `${srcURL}img/home/icons/exprience/database.png`,
-                content: 'Specialized in AI and Machine Learning. Completed a senior project on deep reinforcement learning in financial markets, increasing trading returns using LSTM for advanced analysis.',
-                detail: {
-                    period: { start: 'Sep. 2020', end: 'Jun. 2024' },
-                    organization: { name: 'NSYSU', url: 'https://www.nsysu.edu.tw/' },
-                    location: { city: 'Kaohsiung, TW.', map: 'https://maps.app.goo.gl/bp1ku3nkEJKXud639' }
-                },
-              },
               { // APCS Test Prep Instructor
                 title: 'APCS Test Prep Instructor',
-                icon: `${srcURL}img/home/icons/exprience/consulting.png`,
+                icon: `${srcURL}img/home/icons/exprience/consulting.png`, //consulting.png
                 content: 'Instructed students in C, C++, and Python for AP Computer Science, focusing on core CS concepts, data structures, and algorithms to improve problem-solving skills and exam readiness.',
                 detail: {
-                    period: { start: 'July. 2024', end: 'Present' },
+                    period: { start: 'July. 2024', end: 'Aug. 2025' },
                     organization: { name: 'Jason Tutoring Institute', url: 'https://www.facebook.com/jsonfirst' },
                     location: { city: 'Kaohsiung, TW.', map: 'https://maps.app.goo.gl/tpfgysAySEW2EUDXA' }
                 },
@@ -430,10 +441,10 @@ app.component('project-section', {
                     href: 'https://weiyinghuang.com/game/sliding-puzzle'
                 },
                 { // Problem Solving Journey
-                    title: 'Problem Solving Journey',
+                    title: 'Problem Solving Journey 2026',
                     desc: 'An ongoing exploration into complex algorithms and data structures, progressively solving new challenges.',
                     subdesc: 'Shares selected well-perform solutions and insights from various problem-solving experiences, embracing growth in competitive programming.',
-                    imageSrc: `${srcURL}img/home/project/snapshot/problem-solving.png`,
+                    imageSrc: `${srcURL}img/home/project/snapshot/problem-solving-2026.png`,
                     logoSrc: `${srcURL}img/home/project/title/problem-solving.png`,
                     tags: [
                         { name: 'LeetCode', path: `${srcURL}img/home/project/tech/Leetcode.svg` },
@@ -460,8 +471,8 @@ app.component('project-section', {
     <section :class="className + '-container'">
       <div :class="className + '-content'">
         <div :class="className + '-header'">
-          <h2>Project&nbsp;&nbsp;Work</h2>
-          <p>what I'm working on ?</p>
+          <h2>Side&nbsp;&nbsp;Project</h2>
+          <p>Experiments & ideas that I'm working on</p>
         </div>
         
         <div :class="className + '-grid-wrapper'">

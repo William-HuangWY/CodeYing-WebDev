@@ -63,6 +63,7 @@ body.dark-mode {
   gap: 1.5rem;
   flex-grow: 1;
   justify-content: flex-end;
+  padding-right: 35px;
 }
 .menubar-menu a {
   display: flex;

@@ -13,11 +13,11 @@ export const menuBar = {
             closeIcon: 'fa-solid fa-xmark',
         },
         menuItems: [
-            { text: 'Home', link: '/' },
-            // { text: 'Portfolio', href: '#' },
-            { text: 'Blog', link: '/blog' },
-            { text: 'Contact', link: '/contact' },
-            { text: 'Search', link: '#', icon: 'fas fa-search' } // last-child
+            { text: 'Home', link: '/', visible: true },
+            // { text: 'Portfolio', href: '#', visible: false },
+            { text: 'Blog', link: '/blog', visible: true },
+            { text: 'Contact', link: '/contact', visible: true },
+            { text: 'Search', link: '#', icon: 'fas fa-search', visible: false }, // last-child
         ],
         dropdownOpen: false,
       };
@@ -54,7 +54,7 @@ export const menuBar = {
       </ul>
 
       <ul :class="className + '-menu'">
-        <li v-for="(item, index) in menuItems" :key="index">
+        <li v-for="(item, index) in menuItems" :key="index" v-show="item.visible">
           <a @click="navigateTo(item.link)">
             <i v-if="item.icon" :class="item.icon"></i> 
             <span v-if="!item.icon">{{ item.text }}</span>
@@ -67,7 +67,7 @@ export const menuBar = {
       </div>
 
       <div :class="className + '-dropdown-menu'" :class="{ open: dropdownOpen }">
-        <li v-for="(item, index) in menuItems.slice(0, menuItems.length - 1)" :key="index">
+        <li v-for="(item, index) in menuItems.slice(0, menuItems.length - 1)" :key="index" v-show="item.visible">
           <a @click="navigateTo(item.link)">{{ item.text }}</a>
         </li>
       </div>
