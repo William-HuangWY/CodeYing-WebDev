@@ -27,6 +27,22 @@
   /* button tooltip */
   --tooltip-background-color: #e7e7e7;
   --tooltip-text-color: #333;
+
+  /* Portfolio Navigation */
+  --nav-bg: #e9e7f0;
+  --nav-border: #d2cddd;
+  --nav-text: #514765;
+  --nav-number: #70608f;
+  --nav-hover-bg: #ded9e9;
+  --nav-hover-border: #b9aecf;
+  --nav-hover-text: #403451;
+  --nav-active-bg: #d3cbe2;
+  --nav-active-text: #44345f;
+
+  /* tag */
+  --tag-bg: #eee8ff;
+  --tag-text: #7656a8;
+  --tag-border: #ded1fa;
 }
 * {
   box-sizing: border-box;
@@ -53,6 +69,22 @@ body.dark-mode {
 
   --tooltip-background-color: #333;
   --tooltip-text-color:#fff;
+
+  /* Portfolio Navigation */
+  --nav-bg: #1c182a;
+  --nav-border: #393243;
+  --nav-text: #c3bbd2;
+  --nav-number: #a58bcf;
+  --nav-hover-bg: #362c47;
+  --nav-hover-border: #59476f;
+  --nav-hover-text: #e0d4f2;
+  --nav-active-bg: #3b304b;
+  --nav-active-text: #d9c5f5;
+
+  /* Portfolio Tags */
+  --tag-bg: #292139;
+  --tag-text: #c9aaff;
+  --tag-border: #44345c;
 }
 body::-webkit-scrollbar {
   width: var(--scrollbar-width);

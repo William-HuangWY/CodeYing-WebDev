@@ -14,7 +14,7 @@ export const menuBar = {
         },
         menuItems: [
             { text: 'Home', link: '/', visible: true },
-            // { text: 'Portfolio', href: '#', visible: false },
+            { text: 'Portfolio', link: '/portfolio', visible: true },
             { text: 'Blog', link: '/blog', visible: true },
             { text: 'Contact', link: '/contact', visible: true },
             { text: 'Search', link: '#', icon: 'fas fa-search', visible: false }, // last-child

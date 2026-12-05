@@ -529,6 +529,156 @@ const homePage = {
     `,
 };
 
+const portfolioPage = {
+    data() {
+      return {
+        className: 'portfolio-page',
+        projects: [
+        { // Reel Friends
+          id: 'reel-friends',
+          number: '01',
+          category: 'UNITY · GAME DEVELOPMENT',
+          title: 'Reel Friends',
+          description: 'Reel Friends is an indie low-poly cooperative fishing game that turns fishing into a shared adventure. The game focuses on relaxing exploration, fishing gameplay, and multiplayer interactions, creating an enjoyable experience for players to explore and fish together. As a co-founder and creative director of Isolated Star Studio, I contribute to the game\'s creative direction, gameplay design, and development. My responsibilities include planning gameplay mechanics, developing game systems using Unity and C#, and creating 3D assets with Blender.',
+          tags: ['Unity', 'C#', 'Game Design', 'Blender', 'Multiplayer'],
+          image: `${srcURL}img/portfolio/banner/reel-friends.png`,
+          imageAlt: 'Reel Friends game showcase',
+          links: [
+            {
+              label: 'Isolated Star Studio',
+              url: 'https://github.com/isolated-star-studio'
+            }
+          ],
+          status: 'IN DEVELOPMENT'
+        },
+        { // CVAE Face Aging
+          id: 'genai-face-aging',
+          number: '02',
+          category: 'DEEP LEARNING · GENERATIVE AI',
+          title: 'GenAI Face Aging',
+          description: 'An AI-powered facial aging project exploring how to generate age-progressed images while preserving a person\'s identity. Using a Conditional Variational Autoencoder (CVAE), we developed a model that takes a face image and a target age as input to generate an aged version of the face. I led the team organization, designed the CVAE architecture, and handled most of the model implementation and training. We also incorporated pretrained models for identity preservation and age estimation to evaluate the generated results.',
+          tags: ['Python', 'PyTorch', 'Deep Learning', 'CVAE'],
+          image: `${srcURL}img/portfolio/banner/cvae-aging.png`,
+          imageAlt: 'GenAI face aging generation showcase',
+          links: [
+            {
+              label: 'GitHub Page',
+              url: 'https://github.com/William-HuangWY/Age-Conditioned-Face-Generation'
+            }
+          ],
+          status: 'ACADEMIC PROJECT'
+        },
+        { // Intelligent Wafer Map Recognition
+          id: 'wafer-map-recognition',
+          number: '03',
+          category: 'MACHINE LEARNING · COMPUTER VISION · SEMICONDUCTOR',
+          title: 'Intelligent Wafer Map Recognition',
+          description: 'Developed a neural network-based computer vision system for detecting abnormalities in semiconductor wafer images during my internship at NXP. The project focused on automating wafer inspection through AI-based image recognition, achieving approximately 90% accuracy in defect detection.',
+          tags: ['Python', 'Computer Vision', 'Machine Learning', 'Image Recognition'],
+          image: `${srcURL}img/portfolio/banner/intelligent-wafer-map-recognition.png`,
+          imageAlt: 'Intelligent wafer map recognition system showcase',
+          links: [],
+          status: 'INTERNSHIP PROJECT'
+        },
+        { // Asset Statistics App
+          id: 'asset-statistics-app',
+          number: '04',
+          category: 'FULL-STACK DEVELOPMENT · WEB APPLICATION',
+          title: 'Asset Statistics App',
+          description: 'A personal finance application designed to help users track and manage their assets in one place. The app aims to support different asset categories, including savings, stocks, investments, vehicles, and real estate. It also includes plans for transaction tracking and data visualization to help users understand their asset distribution and monitor their personal wealth.',
+          tags: ['Vue.JS', 'Frontend', 'Backend', 'Web Development'],
+          image: `${srcURL}img/portfolio/banner/asset-statistics-app.png`,
+          imageAlt: 'Asset Statistics App interface',
+          links: [
+            {
+              label: 'GitHub Page',
+              url: 'https://github.com/William-HuangWY/Asset-Statistics-App'
+            }
+          ],
+          status: 'PERSONAL PROJECT'
+        }
+      ],
+      };
+    },
+    methods: {
+      scrollToProject(id) {
+        const element = document.getElementById(id);
+        if (element)  element.scrollIntoView({behavior: 'smooth', block: 'start'});
+      },
+      scrollToTop() {
+        window.scrollTo({top: 0, behavior: 'smooth'});
+      }
+    },
+    template: `
+    <div :class="className + '-container'">
+      <div :class="className + '-header'">
+        <div :class="className + '-header-content'">
+          <span :class="className + '-eyebrow'">2024 — 2026 &nbsp; / &nbsp; SELECTED WORKS</span>
+          <h1>Selected Projects<span></span></h1>
+          <p>A curated collection of my selected projects across<br>game development, artificial intelligence, and software development.</p>
+        </div>
+      </div>
+      <div :class="className + '-nav'">
+        <div :class="className + '-nav-content'">
+            <span :class="className + '-nav-label'">EXPLORE <i class="fa-solid fa-angle-right"></i></span>
+            <button v-for="project in projects" :key="project.id" type="button" :class="className + '-nav-link'" @click="scrollToProject(project.id)">
+              <span class="nav-number">{{ project.number }}</span>
+              <span class="nav-title">{{ project.title }}</span>
+              <i class="fa-solid fa-square-caret-down nav-icon"></i>
+            </button>
+        </div>
+      </div>
+      <div :class="className + '-featured'">
+        <div :class="className + '-section-heading'">
+          <h2>Featured Projects<span></span></h2>
+          <span> 04 &nbsp PROJECTS </span>
+        </div>
+        <div :class="className + '-featured-content'">
+            <div v-for="(project, index) in projects" :key="project.id" :id="project.id" :class="[className + '-project', { 'is-reversed': index % 2 !== 0 }]">
+              <div :class="className + '-project-visual'">
+                  <img v-if="project.image" :src="project.image" :alt="project.imageAlt" loading="lazy">
+                  <div v-else :class="className + '-project-placeholder'">
+                    <span>{{ project.number }}</span>
+                    <p>{{ project.category }}</p>
+                  </div>
+                  <span :class="className + '-project-status'">{{ project.status }}</span>
+              </div>
+              <div :class="className + '-project-info'">
+                <span :class="className + '-project-number'">{{ project.number }} / PROJECT</span>
+                <span :class="className + '-project-category'">{{ project.category }}</span>
+                <h3>{{ project.title }}</h3>
+                <p :class="className + '-project-description'">{{ project.description }}</p>
+                <div :class="className + '-project-tags'">
+                  <span v-for="tag in project.tags" :key="tag">{{ tag }}</span>
+                </div>
+                <div v-if="project.links.length" :class="className + '-project-links'">
+                  <a v-for="link in project.links" :key="link.label" :href="link.url" target="_blank" rel="noopener noreferrer">
+                    <span>
+                      {{ link.label }}
+                      <i class="fa-solid fa-square-up-right" aria-hidden="true"></i>
+                    </span>
+                  </a>
+                </div>
+              </div>
+          </div>
+        </div>
+      </div>
+      <div :class="className + '-end'">
+        <div :class="className + '-end-line'"></div>
+        <div :class="className + '-end-label'">
+          <span>END OF SELECTED WORKS</span>
+          <button type="button" :class="className + '-back-top'" @click="scrollToTop">
+            <span>Back to top</span>
+            <i class="fa-solid fa-arrow-up"></i>
+          </button>
+          <span>2024 — 2026</span>
+        </div>
+      </div>
+    </div>
+    `,
+};
+
+
 const blogPage = {
     data() {
         return {
@@ -655,6 +805,7 @@ const contactPage = {
 
 const routes = [
     { path: '/', component: homePage },
+    { path: '/portfolio', component: portfolioPage },
     { path: '/blog', component: blogPage },
     { path: '/contact', component: contactPage }
 ];
